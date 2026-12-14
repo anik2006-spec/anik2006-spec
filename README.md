@@ -13,11 +13,11 @@
 
 ### 🧑‍💻 About Me
 
-- 🎓 Second-year B.Tech CSE (Data Science) student at **SRM Institute of Technology, KTR**
-- 🏆 Active hackathon participant with my team **Stellar Stack**
-- 📊 Interested in machine learning, applied data science and building AI-powered products
-- 🌱 Currently exploring uplift modeling, RAG systems and real-time AI
-- 📍 From Kolkata, India
+-  Second-year B.Tech CSE (Data Science) student at **SRM Institute of Technology, KTR**
+-  Active hackathon participant with my team **Stellar Stack**
+-  Interested in machine learning, applied data science and building AI-powered products
+-  Currently exploring uplift modeling, RAG systems and real-time AI
+-  From Kolkata, India
 
 ---
 
@@ -38,8 +38,7 @@
 
 ### 🚀 Featured Projects
 
-| Project | Description |
-|---------|-------------|
+ Project | Description 
 | 🛡️ **SentinelAI** | Multimodal continuous authentication and deepfake voice scam detection |
 | 🐾 **VetConnect AI** | RAG-based veterinary chatbot |
 | 🎵 **MoodTune** | Mood-based music recommendation web app |
