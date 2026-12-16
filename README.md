@@ -8,7 +8,6 @@ I enjoy building things, figuring out how they work, and learning by working on 
 
 - B.Tech CSE (Data Science) student
 - Interested in software development, data science and applied AI
-- Hackathon participant; I work with my team, **Stellar Stack**
 - Currently learning more about backend development, machine learning and building useful applications
 
 ### Projects
