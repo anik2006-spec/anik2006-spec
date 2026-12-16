@@ -32,7 +32,3 @@ I'm also working on **SentinelAI**, a project exploring behaviour-based continuo
 ### Currently learning
 
 I'm working on improving my problem-solving, writing cleaner code, and understanding how to take projects from an idea to something people can actually use.
-
-### Find me
-
-- GitHub: [@anik2006-spec](https://github.com/anik2006-spec)
